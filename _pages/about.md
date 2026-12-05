@@ -35,10 +35,11 @@ Currently, I'm working on Multimodal Large Language Models (MLLMs) and AI Agents
 Before that, I conducted research on MLLM reasoning as well as Efficient LLM/MLLM.
 
 # 🔥 News
+- *2026.09*: &nbsp;🎉🎉 One papers got accepted by NeurIPS 2026.
 - *2026.07*: &nbsp;🤓🤓 Great honor to join ByteDance.
 - *2026.06*: &nbsp;🎓🎓 Farewell WHU! Cherishing my great time here.
 - *2025.05*: &nbsp;🎉🎉 One papers got accepted by ACL 2025.
-- *2025.04*: &nbsp;🥺🥺 Soooo lucky to join ByteDance as a Research Intern.
+<!-- - *2025.04*: &nbsp;🥺🥺 Soooo lucky to join ByteDance as a Research Intern. -->
 <!-- - *2024.06*: &nbsp;🎉🎉 Our paper on optimization-based structural pruning is available on [Arxiv](https://arxiv.org/abs/2406.10576), with latest update on 2024.10. -->
 
 <!-- - *2023.09*: &nbsp;🎉🎉 Back to WHU and start to work towards a Masters Degree.
@@ -68,7 +69,7 @@ Yuan Gao<sup>*</sup>, **Zujing Liu**<sup>*</sup>, Weizhong Zhang<sup>*</sup>, Bo
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='https://arxiv.org/html/2510.23482v1/x4.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**On the Faithfulness of Visual Thinking: Measurement and Enhancement**](https://arxiv.org/abs/2510.23482) (Arxiv Preprint)
+[**On the Faithfulness of Visual Thinking: Measurement and Enhancement**](https://arxiv.org/abs/2510.23482) (NeurIPS 2026 Conference)
 
 **Zujing Liu**<sup>*</sup>, Junwen Pan<sup>*</sup>, Qi She, Yuan Gao, Gui-Song Xia
 
@@ -81,7 +82,7 @@ Yuan Gao<sup>*</sup>, **Zujing Liu**<sup>*</sup>, Weizhong Zhang<sup>*</sup>, Bo
 </div>
 
 # 🎖 Honors and Awards
-- *2023-2026(M.Eng.)* Second-Class Academic Scholarship of Wuhan University, DiDi Scholarship
+- *2023-2026(M.Eng.)* Second-Class Academic Scholarship of Wuhan University, DiDi Scholarship, Outstanding Graduate of Wuhan University
 - *2019-2023(B.Eng.)* Second-Class Academic Scholarship of Wuhan University (Top 10%), Outstanding Students of Wuhan University (Top 10%)
 
 # 📖 Educations
